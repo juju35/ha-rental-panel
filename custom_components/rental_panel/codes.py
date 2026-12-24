@@ -113,12 +113,27 @@ async def async_take_back(hass: HomeAssistant, where: dict[str, Any]) -> None:
     elif driver in _SLOTS:
         await _async_call(hass, driver, _SLOTS[driver][1], {"entity_id": lock, "code_slot": slot})
     elif driver == "matter":
+        if where.get("credential") is None:
+            raise HomeAssistantError("the lock never said where it put the code")
         data = {"entity_id": lock, "credential_type": "pin", "credential_index": where["credential"]}
         await _async_call(hass, "matter", "clear_lock_credential", data)
     elif driver == "schlage":
         await _async_call(hass, "schlage", "delete_code", {"entity_id": lock, "name": f"Rental {slot}"})
     elif driver == "zigbee2mqtt":
         await _async_mqtt(hass, lock, slot, None)
+
+
+@callback
+def places_of(hass: HomeAssistant, wheres: list[dict[str, Any]]) -> dict[str, str]:
+    """Where codes were written, for the owner to look: the locks and the slots, never the codes."""
+    locks, slots = [], []
+    for where in wheres:
+        lock = where["lock"] or where["script"] or ""
+        state = hass.states.get(lock)
+        locks.append(state.name if state else lock)
+        slot = where.get("credential", "?") if where["driver"] == "matter" else where["slot"]
+        slots.append(f"Rental {slot}" if where["driver"] == "schlage" else str(slot))
+    return {"lock": ", ".join(dict.fromkeys(locks)), "slots": ", ".join(slots)}
 
 
 async def _async_script(hass: HomeAssistant, where: dict[str, Any], action: str, **values: Any) -> None:

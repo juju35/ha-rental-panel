@@ -106,5 +106,11 @@
         "name": "Nākamā izbraukšana"
       }
     }
+  },
+  "issues": {
+    "code_left": {
+      "title": "Slēdzenē, iespējams, vēl ir kods",
+      "description": "{property} tika noņemts, bet slēdzene neatbildēja: {lock}, iespējams, vēl glabā kodus šajās vietās: {slots}. Noņemiet tos ar roku un pēc tam ignorējiet šo ziņojumu."
+    }
   }
 }

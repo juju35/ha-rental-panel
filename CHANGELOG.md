@@ -1,5 +1,17 @@
 # Changelog
 
+## Unreleased
+
+### Fixes
+
+- A property or the integration removed while its lock does not answer leaves a repair that names the lock and the slots to empty by hand; the code was forgotten without a word
+- A Matter lock that did not say where it put a code no longer stops the panel: the code is told as still in the lock
+- Every stay that overlaps a longer one is told, not only the next one
+
+### Performance
+
+- Nothing is written to the disk while nothing changes; it was written every minute
+
 ## 1.0.0 - 2026-12-24
 
 ### Features

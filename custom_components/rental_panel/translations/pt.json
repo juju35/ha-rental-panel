@@ -106,5 +106,11 @@
         "name": "Próxima partida"
       }
     }
+  },
+  "issues": {
+    "code_left": {
+      "title": "Pode ainda haver um código numa fechadura",
+      "description": "{property} foi removido, mas a fechadura não respondeu: {lock} pode ainda ter os códigos destas posições: {slots}. Remova-os à mão e depois ignore esta mensagem."
+    }
   }
 }

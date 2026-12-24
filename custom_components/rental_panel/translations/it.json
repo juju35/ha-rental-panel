@@ -106,5 +106,11 @@
         "name": "Prossima partenza"
       }
     }
+  },
+  "issues": {
+    "code_left": {
+      "title": "Un codice potrebbe essere ancora in una serratura",
+      "description": "{property} è stato rimosso, ma la serratura non ha risposto: {lock} potrebbe contenere ancora i codici di queste posizioni: {slots}. Rimuovili a mano, poi ignora questo messaggio."
+    }
   }
 }

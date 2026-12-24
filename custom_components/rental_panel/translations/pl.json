@@ -106,5 +106,11 @@
         "name": "Następny wyjazd"
       }
     }
+  },
+  "issues": {
+    "code_left": {
+      "title": "W zamku może nadal być kod",
+      "description": "Usunięto {property}, ale zamek nie odpowiedział: {lock} może nadal zawierać kody z tych pozycji: {slots}. Usuń je ręcznie, a potem zignoruj ten komunikat."
+    }
   }
 }

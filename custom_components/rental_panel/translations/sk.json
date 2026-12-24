@@ -106,5 +106,11 @@
         "name": "Ďalší odchod"
       }
     }
+  },
+  "issues": {
+    "code_left": {
+      "title": "V zámku možno zostal kód",
+      "description": "{property}: objekt bol odstránený, ale zámok neodpovedal. V {lock} možno zostali kódy na týchto pozíciách: {slots}. Odstráňte ich ručne a potom túto správu ignorujte."
+    }
   }
 }

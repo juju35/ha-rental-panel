@@ -106,5 +106,11 @@
         "name": "Nästa avresa"
       }
     }
+  },
+  "issues": {
+    "code_left": {
+      "title": "Det kan finnas en kod kvar i ett lås",
+      "description": "{property} togs bort, men låset svarade inte: {lock} kan ha kvar koderna på dessa platser: {slots}. Ta bort dem för hand och ignorera sedan det här meddelandet."
+    }
   }
 }

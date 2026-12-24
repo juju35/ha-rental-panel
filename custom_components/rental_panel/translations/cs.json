@@ -106,5 +106,11 @@
         "name": "Další odjezd"
       }
     }
+  },
+  "issues": {
+    "code_left": {
+      "title": "V zámku možná zůstal kód",
+      "description": "{property}: objekt byl odstraněn, ale zámek neodpověděl. V {lock} možná zůstaly kódy na těchto pozicích: {slots}. Odstraňte je ručně a pak tuto zprávu ignorujte."
+    }
   }
 }

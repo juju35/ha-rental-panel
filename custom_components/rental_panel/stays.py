@@ -10,7 +10,6 @@ from __future__ import annotations
 import hashlib
 import re
 from datetime import date, datetime, time, timedelta
-from itertools import pairwise
 from typing import Any
 
 from homeassistant.util import dt as dt_util
@@ -123,9 +122,16 @@ def merge(rows: list[Stay]) -> list[Stay]:
 
 
 def overlaps(stays: list[Stay]) -> list[tuple[Stay, Stay]]:
-    """The stays booked twice."""
+    """The stays booked twice, each with the one that keeps the property the longest before it."""
     booked = sorted((s for s in stays if s["kind"] == "stay"), key=lambda s: s["start"])
-    return [(a, b) for a, b in pairwise(booked) if b["start"] < a["end"]]
+    found: list[tuple[Stay, Stay]] = []
+    longest: Stay | None = None
+    for stay in booked:
+        if longest and stay["start"] < longest["end"]:
+            found.append((longest, stay))
+        if longest is None or stay["end"] > longest["end"]:
+            longest = stay
+    return found
 
 
 def moved(old: Stay, rows: list[Stay], known: set[str]) -> Stay | None:

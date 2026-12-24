@@ -106,5 +106,11 @@
         "name": "Næste afrejse"
       }
     }
+  },
+  "issues": {
+    "code_left": {
+      "title": "Der er måske stadig en kode i en lås",
+      "description": "{property} blev fjernet, men låsen svarede ikke: {lock} har måske stadig koderne på disse pladser: {slots}. Fjern dem i hånden, og ignorer derefter denne besked."
+    }
   }
 }

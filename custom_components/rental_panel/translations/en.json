@@ -106,5 +106,11 @@
         "name": "Next departure"
       }
     }
+  },
+  "issues": {
+    "code_left": {
+      "title": "A code may still be in a lock",
+      "description": "{property} was removed, but its lock did not answer: {lock} may still hold the codes of these slots: {slots}. Remove them by hand, then ignore this message."
+    }
   }
 }

@@ -106,5 +106,11 @@
         "name": "Următoarea plecare"
       }
     }
+  },
+  "issues": {
+    "code_left": {
+      "title": "Este posibil ca un cod să fie încă într-o încuietoare",
+      "description": "{property} a fost eliminat, dar încuietoarea nu a răspuns: {lock} poate păstra încă codurile din aceste poziții: {slots}. Ștergeți-le manual, apoi ignorați acest mesaj."
+    }
   }
 }

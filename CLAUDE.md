@@ -37,7 +37,7 @@ gather the CHANGELOG sections of every version since the previous tag.
 The `Version consistency` check (validate.yml) requires the **same version in every place**,
 or the release fails.
 
-Note: a version constant in the **panel JS is checked by the Release job too** — a PR can go green while the release fails silently if that constant is out of sync.
+The version constant of the **panel JS** (`RENTAL_VERSION`) is checked there too, and again by the Release job.
 
 ## Bumping the version
 This is a **panel INTEGRATION** repo. A bump is complete only when **every** file below

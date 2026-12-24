@@ -106,5 +106,11 @@
         "name": "Nächste Abreise"
       }
     }
+  },
+  "issues": {
+    "code_left": {
+      "title": "Ein Code ist vielleicht noch in einem Schloss",
+      "description": "{property} wurde entfernt, aber das Schloss hat nicht geantwortet: {lock} enthält vielleicht noch die Codes dieser Plätze: {slots}. Entfernen Sie sie von Hand und ignorieren Sie dann diese Meldung."
+    }
   }
 }

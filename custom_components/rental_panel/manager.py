@@ -53,6 +53,7 @@ class RentalManager:
         self.sensor_id: str | None = None
         self.revision = 0
         self._shown = ""
+        self._saved = ""
         # Codes are in it: readable by the owner of the files alone
         self._store: Store[dict[str, Any]] = Store(hass, 1, f"{DOMAIN}.{entry.entry_id}", private=True)
         self._data: dict[str, Any] = {"properties": {}, "notified": []}
@@ -110,8 +111,12 @@ class RentalManager:
     async def _started(self, _: Any) -> None:
         await self.async_options_updated()
 
+    def _digest(self) -> str:
+        return json.dumps(self._data, sort_keys=True, default=str)
+
     async def async_flush(self) -> None:
         """Write what is known now."""
+        self._saved = self._digest()
         await self._store.async_save(self._data)
 
     @callback
@@ -138,7 +143,9 @@ class RentalManager:
                     await known.async_read(now)
                 await known.async_evaluate(now)
             await self._async_notify()
-            self._store.async_delay_save(lambda: self._data, 5)
+            if (digest := self._digest()) != self._saved:
+                self._saved = digest
+                self._store.async_delay_save(lambda: self._data, 5)
             self._update(now)
 
     async def async_do(self, act: Callable[[], Any]) -> None:

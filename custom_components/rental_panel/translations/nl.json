@@ -106,5 +106,11 @@
         "name": "Volgend vertrek"
       }
     }
+  },
+  "issues": {
+    "code_left": {
+      "title": "Er staat misschien nog een code in een slot",
+      "description": "{property} is verwijderd, maar het slot antwoordde niet: {lock} bevat misschien nog de codes van deze plaatsen: {slots}. Verwijder ze met de hand en negeer daarna deze melding."
+    }
   }
 }
