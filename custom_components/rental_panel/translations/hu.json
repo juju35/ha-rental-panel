@@ -1,0 +1,110 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Az első szállása",
+        "description": "Adja meg a területeit: a zár, a termosztátok, az ajtók, az ablakok, a szivárgásérzékelők, a lámpák és a vízszelep ezekben található. Lent csak azt válassza ki, aminek másnak kell lennie. Az órák, a kódok, a takarítás és a fűtés a panelen állítható be.",
+        "data": {
+          "name": "Név",
+          "areas": "Területek",
+          "calendars": "Foglalási naptárak",
+          "lock": "Zár",
+          "code_script": "A kódokat író szkript",
+          "climates": "Termosztátok",
+          "openings": "Ajtók és ablakok",
+          "leaks": "Szivárgásérzékelők",
+          "lights": "Lekapcsolandó lámpák",
+          "water": "Vízszelep"
+        },
+        "data_description": {
+          "calendars": "Oldalanként egy, például a Remote Calendar integrációé. Csak olvasásra kerülnek.",
+          "code_script": "Csak olyan zárhoz, amelynek integrációja nem tud kódot írni."
+        }
+      }
+    },
+    "abort": {
+      "single_instance_allowed": "A panel már be van állítva. Inkább adjon hozzá egy szállást."
+    }
+  },
+  "config_subentries": {
+    "property": {
+      "entry_type": "Szállás",
+      "initiate_flow": {
+        "user": "Szállás hozzáadása",
+        "reconfigure": "Entitások módosítása"
+      },
+      "step": {
+        "user": {
+          "title": "Egy szállás",
+          "description": "Adja meg a területeit: ami hozzá tartozik, ezekben található. Lent csak azt válassza ki, aminek másnak kell lennie.",
+          "data": {
+            "name": "Név",
+            "areas": "Területek",
+            "calendars": "Foglalási naptárak",
+            "lock": "Zár",
+            "code_script": "A kódokat író szkript",
+            "climates": "Termosztátok",
+            "openings": "Ajtók és ablakok",
+            "leaks": "Szivárgásérzékelők",
+            "lights": "Lekapcsolandó lámpák",
+            "water": "Vízszelep"
+          },
+          "data_description": {
+            "calendars": "Oldalanként egy, például a Remote Calendar integrációé. Csak olvasásra kerülnek.",
+            "code_script": "Csak olyan zárhoz, amelynek integrációja nem tud kódot írni."
+          }
+        },
+        "reconfigure": {
+          "title": "Egy szállás",
+          "description": "Adja meg a területeit: ami hozzá tartozik, ezekben található. Lent csak azt válassza ki, aminek másnak kell lennie.",
+          "data": {
+            "name": "Név",
+            "areas": "Területek",
+            "calendars": "Foglalási naptárak",
+            "lock": "Zár",
+            "code_script": "A kódokat író szkript",
+            "climates": "Termosztátok",
+            "openings": "Ajtók és ablakok",
+            "leaks": "Szivárgásérzékelők",
+            "lights": "Lekapcsolandó lámpák",
+            "water": "Vízszelep"
+          },
+          "data_description": {
+            "calendars": "Oldalanként egy, például a Remote Calendar integrációé. Csak olvasásra kerülnek.",
+            "code_script": "Csak olyan zárhoz, amelynek integrációja nem tud kódot írni."
+          }
+        }
+      },
+      "abort": {
+        "reconfigure_successful": "A szállás módosult."
+      }
+    }
+  },
+  "entity": {
+    "button": {
+      "cleaned": {
+        "name": "Takarítás kész"
+      }
+    },
+    "sensor": {
+      "attention": {
+        "name": "Teendők"
+      },
+      "status": {
+        "name": "Állapot",
+        "state": {
+          "occupied": "Foglalt",
+          "cleaning": "Takarítandó",
+          "blocked": "Zárolt",
+          "ready": "Kész"
+        }
+      },
+      "next_arrival": {
+        "name": "Következő érkezés"
+      },
+      "next_departure": {
+        "name": "Következő távozás"
+      }
+    }
+  }
+}

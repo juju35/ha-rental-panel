@@ -1,0 +1,110 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Twój pierwszy obiekt",
+        "description": "Podaj jego obszary: zamek, termostaty, drzwi, okna, czujniki wycieku, światła i zawór wody zostaną w nich znalezione. Poniżej wybierz tylko to, co ma być inne. Godziny, kody, sprzątanie i ogrzewanie ustawia się w panelu.",
+        "data": {
+          "name": "Nazwa",
+          "areas": "Obszary",
+          "calendars": "Kalendarze rezerwacji",
+          "lock": "Zamek",
+          "code_script": "Skrypt zapisujący kody",
+          "climates": "Termostaty",
+          "openings": "Drzwi i okna",
+          "leaks": "Czujniki wycieku",
+          "lights": "Światła do zgaszenia",
+          "water": "Zawór wody"
+        },
+        "data_description": {
+          "calendars": "Jeden na serwis, na przykład z integracji Remote Calendar. Są tylko odczytywane.",
+          "code_script": "Tylko dla zamka, którego integracja nie potrafi zapisać kodów."
+        }
+      }
+    },
+    "abort": {
+      "single_instance_allowed": "Panel jest już skonfigurowany. Dodaj do niego obiekt."
+    }
+  },
+  "config_subentries": {
+    "property": {
+      "entry_type": "Obiekt",
+      "initiate_flow": {
+        "user": "Dodaj obiekt",
+        "reconfigure": "Zmień encje"
+      },
+      "step": {
+        "user": {
+          "title": "Obiekt wynajmu",
+          "description": "Podaj jego obszary: elementy obiektu zostaną w nich znalezione. Poniżej wybierz tylko to, co ma być inne.",
+          "data": {
+            "name": "Nazwa",
+            "areas": "Obszary",
+            "calendars": "Kalendarze rezerwacji",
+            "lock": "Zamek",
+            "code_script": "Skrypt zapisujący kody",
+            "climates": "Termostaty",
+            "openings": "Drzwi i okna",
+            "leaks": "Czujniki wycieku",
+            "lights": "Światła do zgaszenia",
+            "water": "Zawór wody"
+          },
+          "data_description": {
+            "calendars": "Jeden na serwis, na przykład z integracji Remote Calendar. Są tylko odczytywane.",
+            "code_script": "Tylko dla zamka, którego integracja nie potrafi zapisać kodów."
+          }
+        },
+        "reconfigure": {
+          "title": "Obiekt wynajmu",
+          "description": "Podaj jego obszary: elementy obiektu zostaną w nich znalezione. Poniżej wybierz tylko to, co ma być inne.",
+          "data": {
+            "name": "Nazwa",
+            "areas": "Obszary",
+            "calendars": "Kalendarze rezerwacji",
+            "lock": "Zamek",
+            "code_script": "Skrypt zapisujący kody",
+            "climates": "Termostaty",
+            "openings": "Drzwi i okna",
+            "leaks": "Czujniki wycieku",
+            "lights": "Światła do zgaszenia",
+            "water": "Zawór wody"
+          },
+          "data_description": {
+            "calendars": "Jeden na serwis, na przykład z integracji Remote Calendar. Są tylko odczytywane.",
+            "code_script": "Tylko dla zamka, którego integracja nie potrafi zapisać kodów."
+          }
+        }
+      },
+      "abort": {
+        "reconfigure_successful": "Obiekt został zmieniony."
+      }
+    }
+  },
+  "entity": {
+    "button": {
+      "cleaned": {
+        "name": "Sprzątanie skończone"
+      }
+    },
+    "sensor": {
+      "attention": {
+        "name": "Do zrobienia"
+      },
+      "status": {
+        "name": "Stan",
+        "state": {
+          "occupied": "Zajęty",
+          "cleaning": "Do sprzątania",
+          "blocked": "Zablokowany",
+          "ready": "Gotowy"
+        }
+      },
+      "next_arrival": {
+        "name": "Następny przyjazd"
+      },
+      "next_departure": {
+        "name": "Następny wyjazd"
+      }
+    }
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Jūsu pirmais mājoklis",
+        "description": "Norādiet tā zonas: slēdzene, termostati, durvis, logi, noplūdes sensori, gaismas un ūdens vārsts tiks atrasti tajās. Zemāk izvēlieties tikai to, kam jābūt citādi. Laikus, kodus, uzkopšanu un apkuri iestata panelī.",
+        "data": {
+          "name": "Vārds",
+          "areas": "Zonas",
+          "calendars": "Rezervāciju kalendāri",
+          "lock": "Slēdzene",
+          "code_script": "Skripts, kas ieraksta kodus",
+          "climates": "Termostati",
+          "openings": "Durvis un logi",
+          "leaks": "Noplūdes sensori",
+          "lights": "Izslēdzamās gaismas",
+          "water": "Ūdens vārsts"
+        },
+        "data_description": {
+          "calendars": "Pa vienam katrai vietnei, piemēram, no integrācijas Remote Calendar. Tie tiek tikai lasīti.",
+          "code_script": "Tikai slēdzenei, kuras integrācija nevar ierakstīt kodus."
+        }
+      }
+    },
+    "abort": {
+      "single_instance_allowed": "Panelis jau ir iestatīts. Labāk pievienojiet tam mājokli."
+    }
+  },
+  "config_subentries": {
+    "property": {
+      "entry_type": "Mājoklis",
+      "initiate_flow": {
+        "user": "Pievienot mājokli",
+        "reconfigure": "Mainīt entītijas"
+      },
+      "step": {
+        "user": {
+          "title": "Viens mājoklis",
+          "description": "Norādiet tā zonas: tas, no kā mājoklis sastāv, tiks atrasts tajās. Zemāk izvēlieties tikai to, kam jābūt citādi.",
+          "data": {
+            "name": "Vārds",
+            "areas": "Zonas",
+            "calendars": "Rezervāciju kalendāri",
+            "lock": "Slēdzene",
+            "code_script": "Skripts, kas ieraksta kodus",
+            "climates": "Termostati",
+            "openings": "Durvis un logi",
+            "leaks": "Noplūdes sensori",
+            "lights": "Izslēdzamās gaismas",
+            "water": "Ūdens vārsts"
+          },
+          "data_description": {
+            "calendars": "Pa vienam katrai vietnei, piemēram, no integrācijas Remote Calendar. Tie tiek tikai lasīti.",
+            "code_script": "Tikai slēdzenei, kuras integrācija nevar ierakstīt kodus."
+          }
+        },
+        "reconfigure": {
+          "title": "Viens mājoklis",
+          "description": "Norādiet tā zonas: tas, no kā mājoklis sastāv, tiks atrasts tajās. Zemāk izvēlieties tikai to, kam jābūt citādi.",
+          "data": {
+            "name": "Vārds",
+            "areas": "Zonas",
+            "calendars": "Rezervāciju kalendāri",
+            "lock": "Slēdzene",
+            "code_script": "Skripts, kas ieraksta kodus",
+            "climates": "Termostati",
+            "openings": "Durvis un logi",
+            "leaks": "Noplūdes sensori",
+            "lights": "Izslēdzamās gaismas",
+            "water": "Ūdens vārsts"
+          },
+          "data_description": {
+            "calendars": "Pa vienam katrai vietnei, piemēram, no integrācijas Remote Calendar. Tie tiek tikai lasīti.",
+            "code_script": "Tikai slēdzenei, kuras integrācija nevar ierakstīt kodus."
+          }
+        }
+      },
+      "abort": {
+        "reconfigure_successful": "Mājoklis tika mainīts."
+      }
+    }
+  },
+  "entity": {
+    "button": {
+      "cleaned": {
+        "name": "Uzkopšana pabeigta"
+      }
+    },
+    "sensor": {
+      "attention": {
+        "name": "Darāmais"
+      },
+      "status": {
+        "name": "Stāvoklis",
+        "state": {
+          "occupied": "Aizņemts",
+          "cleaning": "Jāuzkopj",
+          "blocked": "Bloķēts",
+          "ready": "Gatavs"
+        }
+      },
+      "next_arrival": {
+        "name": "Nākamā ierašanās"
+      },
+      "next_departure": {
+        "name": "Nākamā izbraukšana"
+      }
+    }
+  }
+}

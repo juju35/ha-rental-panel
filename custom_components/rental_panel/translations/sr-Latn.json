@@ -1,0 +1,110 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Vaš prvi smeštaj",
+        "description": "Navedite njegove oblasti: brava, termostati, vrata, prozori, senzori curenja, svetla i ventil za vodu nalaze se u njima. Ispod izaberite samo ono što treba da bude drugačije. Vremena, šifre, čišćenje i grejanje podešavaju se u panelu.",
+        "data": {
+          "name": "Ime",
+          "areas": "Oblasti",
+          "calendars": "Kalendari rezervacija",
+          "lock": "Brava",
+          "code_script": "Skripta koja upisuje šifre",
+          "climates": "Termostati",
+          "openings": "Vrata i prozori",
+          "leaks": "Senzori curenja",
+          "lights": "Svetla za gašenje",
+          "water": "Ventil za vodu"
+        },
+        "data_description": {
+          "calendars": "Jedan za svaki sajt, kao iz integracije Remote Calendar. Samo se čitaju.",
+          "code_script": "Samo za bravu čija integracija ne ume da upiše šifre."
+        }
+      }
+    },
+    "abort": {
+      "single_instance_allowed": "Panel je već podešen. Radije mu dodajte smeštaj."
+    }
+  },
+  "config_subentries": {
+    "property": {
+      "entry_type": "Smeštaj",
+      "initiate_flow": {
+        "user": "Dodaj smeštaj",
+        "reconfigure": "Promeni entitete"
+      },
+      "step": {
+        "user": {
+          "title": "Jedan smeštaj",
+          "description": "Navedite njegove oblasti: od čega se sastoji nalazi se u njima. Ispod izaberite samo ono što treba da bude drugačije.",
+          "data": {
+            "name": "Ime",
+            "areas": "Oblasti",
+            "calendars": "Kalendari rezervacija",
+            "lock": "Brava",
+            "code_script": "Skripta koja upisuje šifre",
+            "climates": "Termostati",
+            "openings": "Vrata i prozori",
+            "leaks": "Senzori curenja",
+            "lights": "Svetla za gašenje",
+            "water": "Ventil za vodu"
+          },
+          "data_description": {
+            "calendars": "Jedan za svaki sajt, kao iz integracije Remote Calendar. Samo se čitaju.",
+            "code_script": "Samo za bravu čija integracija ne ume da upiše šifre."
+          }
+        },
+        "reconfigure": {
+          "title": "Jedan smeštaj",
+          "description": "Navedite njegove oblasti: od čega se sastoji nalazi se u njima. Ispod izaberite samo ono što treba da bude drugačije.",
+          "data": {
+            "name": "Ime",
+            "areas": "Oblasti",
+            "calendars": "Kalendari rezervacija",
+            "lock": "Brava",
+            "code_script": "Skripta koja upisuje šifre",
+            "climates": "Termostati",
+            "openings": "Vrata i prozori",
+            "leaks": "Senzori curenja",
+            "lights": "Svetla za gašenje",
+            "water": "Ventil za vodu"
+          },
+          "data_description": {
+            "calendars": "Jedan za svaki sajt, kao iz integracije Remote Calendar. Samo se čitaju.",
+            "code_script": "Samo za bravu čija integracija ne ume da upiše šifre."
+          }
+        }
+      },
+      "abort": {
+        "reconfigure_successful": "Smeštaj je izmenjen."
+      }
+    }
+  },
+  "entity": {
+    "button": {
+      "cleaned": {
+        "name": "Čišćenje završeno"
+      }
+    },
+    "sensor": {
+      "attention": {
+        "name": "Za rešavanje"
+      },
+      "status": {
+        "name": "Stanje",
+        "state": {
+          "occupied": "Zauzeto",
+          "cleaning": "Za čišćenje",
+          "blocked": "Blokirano",
+          "ready": "Spremno"
+        }
+      },
+      "next_arrival": {
+        "name": "Sledeći dolazak"
+      },
+      "next_departure": {
+        "name": "Sledeći odlazak"
+      }
+    }
+  }
+}

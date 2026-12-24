@@ -1,0 +1,110 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Votre premier logement",
+        "description": "Donnez ses pièces : la serrure, les thermostats, les portes, les fenêtres, les détecteurs de fuite, les lumières et la vanne d’eau y sont trouvés. Ne choisissez ci-dessous que ce qui doit être différent. Les heures, les codes, le ménage et le chauffage se règlent dans le panneau.",
+        "data": {
+          "name": "Nom",
+          "areas": "Pièces",
+          "calendars": "Calendriers des réservations",
+          "lock": "Serrure",
+          "code_script": "Script qui écrit les codes",
+          "climates": "Thermostats",
+          "openings": "Portes et fenêtres",
+          "leaks": "Détecteurs de fuite",
+          "lights": "Lumières à éteindre",
+          "water": "Vanne d’eau"
+        },
+        "data_description": {
+          "calendars": "Un par site, comme ceux de l’intégration Remote Calendar. Ils sont seulement lus.",
+          "code_script": "Seulement pour une serrure dont l’intégration ne sait pas écrire de code."
+        }
+      }
+    },
+    "abort": {
+      "single_instance_allowed": "Le panneau est déjà installé. Ajoutez-y plutôt un logement."
+    }
+  },
+  "config_subentries": {
+    "property": {
+      "entry_type": "Logement",
+      "initiate_flow": {
+        "user": "Ajouter un logement",
+        "reconfigure": "Changer les entités"
+      },
+      "step": {
+        "user": {
+          "title": "Un logement",
+          "description": "Donnez ses pièces : ce qui le compose y est trouvé. Ne choisissez ci-dessous que ce qui doit être différent.",
+          "data": {
+            "name": "Nom",
+            "areas": "Pièces",
+            "calendars": "Calendriers des réservations",
+            "lock": "Serrure",
+            "code_script": "Script qui écrit les codes",
+            "climates": "Thermostats",
+            "openings": "Portes et fenêtres",
+            "leaks": "Détecteurs de fuite",
+            "lights": "Lumières à éteindre",
+            "water": "Vanne d’eau"
+          },
+          "data_description": {
+            "calendars": "Un par site, comme ceux de l’intégration Remote Calendar. Ils sont seulement lus.",
+            "code_script": "Seulement pour une serrure dont l’intégration ne sait pas écrire de code."
+          }
+        },
+        "reconfigure": {
+          "title": "Un logement",
+          "description": "Donnez ses pièces : ce qui le compose y est trouvé. Ne choisissez ci-dessous que ce qui doit être différent.",
+          "data": {
+            "name": "Nom",
+            "areas": "Pièces",
+            "calendars": "Calendriers des réservations",
+            "lock": "Serrure",
+            "code_script": "Script qui écrit les codes",
+            "climates": "Thermostats",
+            "openings": "Portes et fenêtres",
+            "leaks": "Détecteurs de fuite",
+            "lights": "Lumières à éteindre",
+            "water": "Vanne d’eau"
+          },
+          "data_description": {
+            "calendars": "Un par site, comme ceux de l’intégration Remote Calendar. Ils sont seulement lus.",
+            "code_script": "Seulement pour une serrure dont l’intégration ne sait pas écrire de code."
+          }
+        }
+      },
+      "abort": {
+        "reconfigure_successful": "Le logement a été modifié."
+      }
+    }
+  },
+  "entity": {
+    "button": {
+      "cleaned": {
+        "name": "Ménage fini"
+      }
+    },
+    "sensor": {
+      "attention": {
+        "name": "À faire"
+      },
+      "status": {
+        "name": "Statut",
+        "state": {
+          "occupied": "Occupé",
+          "cleaning": "À nettoyer",
+          "blocked": "Bloqué",
+          "ready": "Prêt"
+        }
+      },
+      "next_arrival": {
+        "name": "Prochaine arrivée"
+      },
+      "next_departure": {
+        "name": "Prochain départ"
+      }
+    }
+  }
+}

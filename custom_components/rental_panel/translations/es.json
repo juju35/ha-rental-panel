@@ -1,0 +1,110 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Tu primer alojamiento",
+        "description": "Indica sus áreas: la cerradura, los termostatos, las puertas, las ventanas, los sensores de fuga, las luces y la válvula del agua se encuentran en ellas. Elige abajo solo lo que deba ser distinto. Las horas, los códigos, la limpieza y la calefacción se ajustan en el panel.",
+        "data": {
+          "name": "Nombre",
+          "areas": "Áreas",
+          "calendars": "Calendarios de reservas",
+          "lock": "Cerradura",
+          "code_script": "Script que escribe los códigos",
+          "climates": "Termostatos",
+          "openings": "Puertas y ventanas",
+          "leaks": "Sensores de fuga",
+          "lights": "Luces que apagar",
+          "water": "Válvula del agua"
+        },
+        "data_description": {
+          "calendars": "Uno por web, como los de la integración Remote Calendar. Solo se leen.",
+          "code_script": "Solo para una cerradura cuya integración no puede escribir códigos."
+        }
+      }
+    },
+    "abort": {
+      "single_instance_allowed": "El panel ya está configurado. Añádele un alojamiento."
+    }
+  },
+  "config_subentries": {
+    "property": {
+      "entry_type": "Alojamiento",
+      "initiate_flow": {
+        "user": "Añadir un alojamiento",
+        "reconfigure": "Cambiar las entidades"
+      },
+      "step": {
+        "user": {
+          "title": "Un alojamiento",
+          "description": "Indica sus áreas: lo que lo compone se encuentra en ellas. Elige abajo solo lo que deba ser distinto.",
+          "data": {
+            "name": "Nombre",
+            "areas": "Áreas",
+            "calendars": "Calendarios de reservas",
+            "lock": "Cerradura",
+            "code_script": "Script que escribe los códigos",
+            "climates": "Termostatos",
+            "openings": "Puertas y ventanas",
+            "leaks": "Sensores de fuga",
+            "lights": "Luces que apagar",
+            "water": "Válvula del agua"
+          },
+          "data_description": {
+            "calendars": "Uno por web, como los de la integración Remote Calendar. Solo se leen.",
+            "code_script": "Solo para una cerradura cuya integración no puede escribir códigos."
+          }
+        },
+        "reconfigure": {
+          "title": "Un alojamiento",
+          "description": "Indica sus áreas: lo que lo compone se encuentra en ellas. Elige abajo solo lo que deba ser distinto.",
+          "data": {
+            "name": "Nombre",
+            "areas": "Áreas",
+            "calendars": "Calendarios de reservas",
+            "lock": "Cerradura",
+            "code_script": "Script que escribe los códigos",
+            "climates": "Termostatos",
+            "openings": "Puertas y ventanas",
+            "leaks": "Sensores de fuga",
+            "lights": "Luces que apagar",
+            "water": "Válvula del agua"
+          },
+          "data_description": {
+            "calendars": "Uno por web, como los de la integración Remote Calendar. Solo se leen.",
+            "code_script": "Solo para una cerradura cuya integración no puede escribir códigos."
+          }
+        }
+      },
+      "abort": {
+        "reconfigure_successful": "El alojamiento se ha modificado."
+      }
+    }
+  },
+  "entity": {
+    "button": {
+      "cleaned": {
+        "name": "Limpieza terminada"
+      }
+    },
+    "sensor": {
+      "attention": {
+        "name": "Por hacer"
+      },
+      "status": {
+        "name": "Estado",
+        "state": {
+          "occupied": "Ocupado",
+          "cleaning": "Por limpiar",
+          "blocked": "Bloqueado",
+          "ready": "Listo"
+        }
+      },
+      "next_arrival": {
+        "name": "Próxima llegada"
+      },
+      "next_departure": {
+        "name": "Próxima salida"
+      }
+    }
+  }
+}

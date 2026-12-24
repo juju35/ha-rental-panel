@@ -1,0 +1,110 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Ditt första boende",
+        "description": "Ange dess områden: låset, termostaterna, dörrarna, fönstren, läcksensorerna, lamporna och vattenventilen hittas i dem. Välj nedan bara det som ska vara annorlunda. Tider, koder, städning och värme ställs in i panelen.",
+        "data": {
+          "name": "Namn",
+          "areas": "Områden",
+          "calendars": "Bokningskalendrar",
+          "lock": "Lås",
+          "code_script": "Skript som skriver koderna",
+          "climates": "Termostater",
+          "openings": "Dörrar och fönster",
+          "leaks": "Läcksensorer",
+          "lights": "Lampor att släcka",
+          "water": "Vattenventil"
+        },
+        "data_description": {
+          "calendars": "En per sajt, som de från integrationen Remote Calendar. De läses bara.",
+          "code_script": "Bara för ett lås vars integration inte kan skriva koder."
+        }
+      }
+    },
+    "abort": {
+      "single_instance_allowed": "Panelen är redan inställd. Lägg till ett boende i den i stället."
+    }
+  },
+  "config_subentries": {
+    "property": {
+      "entry_type": "Boende",
+      "initiate_flow": {
+        "user": "Lägg till ett boende",
+        "reconfigure": "Ändra entiteterna"
+      },
+      "step": {
+        "user": {
+          "title": "Ett boende",
+          "description": "Ange dess områden: det boendet består av hittas i dem. Välj nedan bara det som ska vara annorlunda.",
+          "data": {
+            "name": "Namn",
+            "areas": "Områden",
+            "calendars": "Bokningskalendrar",
+            "lock": "Lås",
+            "code_script": "Skript som skriver koderna",
+            "climates": "Termostater",
+            "openings": "Dörrar och fönster",
+            "leaks": "Läcksensorer",
+            "lights": "Lampor att släcka",
+            "water": "Vattenventil"
+          },
+          "data_description": {
+            "calendars": "En per sajt, som de från integrationen Remote Calendar. De läses bara.",
+            "code_script": "Bara för ett lås vars integration inte kan skriva koder."
+          }
+        },
+        "reconfigure": {
+          "title": "Ett boende",
+          "description": "Ange dess områden: det boendet består av hittas i dem. Välj nedan bara det som ska vara annorlunda.",
+          "data": {
+            "name": "Namn",
+            "areas": "Områden",
+            "calendars": "Bokningskalendrar",
+            "lock": "Lås",
+            "code_script": "Skript som skriver koderna",
+            "climates": "Termostater",
+            "openings": "Dörrar och fönster",
+            "leaks": "Läcksensorer",
+            "lights": "Lampor att släcka",
+            "water": "Vattenventil"
+          },
+          "data_description": {
+            "calendars": "En per sajt, som de från integrationen Remote Calendar. De läses bara.",
+            "code_script": "Bara för ett lås vars integration inte kan skriva koder."
+          }
+        }
+      },
+      "abort": {
+        "reconfigure_successful": "Boendet ändrades."
+      }
+    }
+  },
+  "entity": {
+    "button": {
+      "cleaned": {
+        "name": "Städning klar"
+      }
+    },
+    "sensor": {
+      "attention": {
+        "name": "Att göra"
+      },
+      "status": {
+        "name": "Status",
+        "state": {
+          "occupied": "Upptaget",
+          "cleaning": "Ska städas",
+          "blocked": "Spärrat",
+          "ready": "Klart"
+        }
+      },
+      "next_arrival": {
+        "name": "Nästa ankomst"
+      },
+      "next_departure": {
+        "name": "Nästa avresa"
+      }
+    }
+  }
+}

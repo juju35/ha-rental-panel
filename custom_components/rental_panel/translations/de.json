@@ -1,0 +1,110 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Deine erste Unterkunft",
+        "description": "Nenne ihre Bereiche: Schloss, Thermostate, Türen, Fenster, Lecksensoren, Lichter und Wasserventil werden darin gefunden. Wähle unten nur, was anders sein soll. Uhrzeiten, Codes, Reinigung und Heizung stellst du im Panel ein.",
+        "data": {
+          "name": "Name",
+          "areas": "Bereiche",
+          "calendars": "Buchungskalender",
+          "lock": "Schloss",
+          "code_script": "Skript, das die Codes schreibt",
+          "climates": "Thermostate",
+          "openings": "Türen und Fenster",
+          "leaks": "Lecksensoren",
+          "lights": "Auszuschaltende Lichter",
+          "water": "Wasserventil"
+        },
+        "data_description": {
+          "calendars": "Einer pro Portal, etwa die der Integration Remote Calendar. Sie werden nur gelesen.",
+          "code_script": "Nur für ein Schloss, dessen Integration keine Codes schreiben kann."
+        }
+      }
+    },
+    "abort": {
+      "single_instance_allowed": "Das Panel ist schon eingerichtet. Füge ihm stattdessen eine Unterkunft hinzu."
+    }
+  },
+  "config_subentries": {
+    "property": {
+      "entry_type": "Unterkunft",
+      "initiate_flow": {
+        "user": "Unterkunft hinzufügen",
+        "reconfigure": "Entitäten ändern"
+      },
+      "step": {
+        "user": {
+          "title": "Eine Unterkunft",
+          "description": "Nenne ihre Bereiche: Woraus sie besteht, wird darin gefunden. Wähle unten nur, was anders sein soll.",
+          "data": {
+            "name": "Name",
+            "areas": "Bereiche",
+            "calendars": "Buchungskalender",
+            "lock": "Schloss",
+            "code_script": "Skript, das die Codes schreibt",
+            "climates": "Thermostate",
+            "openings": "Türen und Fenster",
+            "leaks": "Lecksensoren",
+            "lights": "Auszuschaltende Lichter",
+            "water": "Wasserventil"
+          },
+          "data_description": {
+            "calendars": "Einer pro Portal, etwa die der Integration Remote Calendar. Sie werden nur gelesen.",
+            "code_script": "Nur für ein Schloss, dessen Integration keine Codes schreiben kann."
+          }
+        },
+        "reconfigure": {
+          "title": "Eine Unterkunft",
+          "description": "Nenne ihre Bereiche: Woraus sie besteht, wird darin gefunden. Wähle unten nur, was anders sein soll.",
+          "data": {
+            "name": "Name",
+            "areas": "Bereiche",
+            "calendars": "Buchungskalender",
+            "lock": "Schloss",
+            "code_script": "Skript, das die Codes schreibt",
+            "climates": "Thermostate",
+            "openings": "Türen und Fenster",
+            "leaks": "Lecksensoren",
+            "lights": "Auszuschaltende Lichter",
+            "water": "Wasserventil"
+          },
+          "data_description": {
+            "calendars": "Einer pro Portal, etwa die der Integration Remote Calendar. Sie werden nur gelesen.",
+            "code_script": "Nur für ein Schloss, dessen Integration keine Codes schreiben kann."
+          }
+        }
+      },
+      "abort": {
+        "reconfigure_successful": "Die Unterkunft wurde geändert."
+      }
+    }
+  },
+  "entity": {
+    "button": {
+      "cleaned": {
+        "name": "Reinigung fertig"
+      }
+    },
+    "sensor": {
+      "attention": {
+        "name": "Zu erledigen"
+      },
+      "status": {
+        "name": "Status",
+        "state": {
+          "occupied": "Belegt",
+          "cleaning": "Zu reinigen",
+          "blocked": "Gesperrt",
+          "ready": "Bereit"
+        }
+      },
+      "next_arrival": {
+        "name": "Nächste Anreise"
+      },
+      "next_departure": {
+        "name": "Nächste Abreise"
+      }
+    }
+  }
+}

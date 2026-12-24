@@ -1,0 +1,34 @@
+{
+  "domain": "rental_panel",
+  "name": "Rental",
+  "after_dependencies": [
+    "calendar",
+    "climate",
+    "light",
+    "lock",
+    "matter",
+    "mqtt",
+    "recorder",
+    "schlage",
+    "script",
+    "valve",
+    "zha",
+    "zwave_js"
+  ],
+  "codeowners": [
+    "@juju35"
+  ],
+  "config_flow": true,
+  "dependencies": [
+    "frontend",
+    "http",
+    "panel_custom"
+  ],
+  "documentation": "https://github.com/juju35/ha-rental-panel",
+  "integration_type": "service",
+  "iot_class": "calculated",
+  "issue_tracker": "https://github.com/juju35/ha-rental-panel/issues",
+  "requirements": [],
+  "single_config_entry": true,
+  "version": "1.0.0"
+}

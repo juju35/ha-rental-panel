@@ -1,0 +1,110 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Your first property",
+        "description": "Give its areas: the lock, the thermostats, the doors, the windows, the leak sensors, the lights and the water valve are found in them. Pick below only what has to be different. The hours, the codes, the cleaning and the heating are set in the panel.",
+        "data": {
+          "name": "Name",
+          "areas": "Areas",
+          "calendars": "Booking calendars",
+          "lock": "Lock",
+          "code_script": "Script that writes the codes",
+          "climates": "Thermostats",
+          "openings": "Doors and windows",
+          "leaks": "Leak sensors",
+          "lights": "Lights to turn off",
+          "water": "Water valve"
+        },
+        "data_description": {
+          "calendars": "One for each site, such as those of the Remote Calendar integration. They are only read.",
+          "code_script": "Only for a lock whose integration cannot write codes."
+        }
+      }
+    },
+    "abort": {
+      "single_instance_allowed": "The panel is already set up. Add a property to it instead."
+    }
+  },
+  "config_subentries": {
+    "property": {
+      "entry_type": "Property",
+      "initiate_flow": {
+        "user": "Add a property",
+        "reconfigure": "Change the entities"
+      },
+      "step": {
+        "user": {
+          "title": "A property",
+          "description": "Give its areas: what it is made of is found in them. Pick below only what has to be different.",
+          "data": {
+            "name": "Name",
+            "areas": "Areas",
+            "calendars": "Booking calendars",
+            "lock": "Lock",
+            "code_script": "Script that writes the codes",
+            "climates": "Thermostats",
+            "openings": "Doors and windows",
+            "leaks": "Leak sensors",
+            "lights": "Lights to turn off",
+            "water": "Water valve"
+          },
+          "data_description": {
+            "calendars": "One for each site, such as those of the Remote Calendar integration. They are only read.",
+            "code_script": "Only for a lock whose integration cannot write codes."
+          }
+        },
+        "reconfigure": {
+          "title": "A property",
+          "description": "Give its areas: what it is made of is found in them. Pick below only what has to be different.",
+          "data": {
+            "name": "Name",
+            "areas": "Areas",
+            "calendars": "Booking calendars",
+            "lock": "Lock",
+            "code_script": "Script that writes the codes",
+            "climates": "Thermostats",
+            "openings": "Doors and windows",
+            "leaks": "Leak sensors",
+            "lights": "Lights to turn off",
+            "water": "Water valve"
+          },
+          "data_description": {
+            "calendars": "One for each site, such as those of the Remote Calendar integration. They are only read.",
+            "code_script": "Only for a lock whose integration cannot write codes."
+          }
+        }
+      },
+      "abort": {
+        "reconfigure_successful": "The property was changed."
+      }
+    }
+  },
+  "entity": {
+    "button": {
+      "cleaned": {
+        "name": "Cleaning done"
+      }
+    },
+    "sensor": {
+      "attention": {
+        "name": "To see to"
+      },
+      "status": {
+        "name": "Status",
+        "state": {
+          "occupied": "Occupied",
+          "cleaning": "To clean",
+          "blocked": "Kept free",
+          "ready": "Ready"
+        }
+      },
+      "next_arrival": {
+        "name": "Next arrival"
+      },
+      "next_departure": {
+        "name": "Next departure"
+      }
+    }
+  }
+}
