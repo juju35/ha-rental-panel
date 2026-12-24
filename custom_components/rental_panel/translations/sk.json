@@ -1,0 +1,110 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Vaše prvé ubytovanie",
+        "description": "Uveďte jeho oblasti: zámok, termostaty, dvere, okná, snímače úniku, svetlá a vodný ventil sa nájdu v nich. Nižšie vyberte len to, čo má byť inak. Časy, kódy, upratovanie a kúrenie sa nastavujú v paneli.",
+        "data": {
+          "name": "Meno",
+          "areas": "Oblasti",
+          "calendars": "Kalendáre rezervácií",
+          "lock": "Zámok",
+          "code_script": "Skript, ktorý zapisuje kódy",
+          "climates": "Termostaty",
+          "openings": "Dvere a okná",
+          "leaks": "Snímače úniku",
+          "lights": "Svetlá na zhasnutie",
+          "water": "Vodný ventil"
+        },
+        "data_description": {
+          "calendars": "Jeden pre každý web, napríklad z integrácie Remote Calendar. Len sa čítajú.",
+          "code_script": "Len pre zámok, ktorého integrácia nevie zapisovať kódy."
+        }
+      }
+    },
+    "abort": {
+      "single_instance_allowed": "Panel je už nastavený. Pridajte doň radšej ubytovanie."
+    }
+  },
+  "config_subentries": {
+    "property": {
+      "entry_type": "Ubytovanie",
+      "initiate_flow": {
+        "user": "Pridať ubytovanie",
+        "reconfigure": "Zmeniť entity"
+      },
+      "step": {
+        "user": {
+          "title": "Jedno ubytovanie",
+          "description": "Uveďte jeho oblasti: z čoho sa skladá, sa nájde v nich. Nižšie vyberte len to, čo má byť inak.",
+          "data": {
+            "name": "Meno",
+            "areas": "Oblasti",
+            "calendars": "Kalendáre rezervácií",
+            "lock": "Zámok",
+            "code_script": "Skript, ktorý zapisuje kódy",
+            "climates": "Termostaty",
+            "openings": "Dvere a okná",
+            "leaks": "Snímače úniku",
+            "lights": "Svetlá na zhasnutie",
+            "water": "Vodný ventil"
+          },
+          "data_description": {
+            "calendars": "Jeden pre každý web, napríklad z integrácie Remote Calendar. Len sa čítajú.",
+            "code_script": "Len pre zámok, ktorého integrácia nevie zapisovať kódy."
+          }
+        },
+        "reconfigure": {
+          "title": "Jedno ubytovanie",
+          "description": "Uveďte jeho oblasti: z čoho sa skladá, sa nájde v nich. Nižšie vyberte len to, čo má byť inak.",
+          "data": {
+            "name": "Meno",
+            "areas": "Oblasti",
+            "calendars": "Kalendáre rezervácií",
+            "lock": "Zámok",
+            "code_script": "Skript, ktorý zapisuje kódy",
+            "climates": "Termostaty",
+            "openings": "Dvere a okná",
+            "leaks": "Snímače úniku",
+            "lights": "Svetlá na zhasnutie",
+            "water": "Vodný ventil"
+          },
+          "data_description": {
+            "calendars": "Jeden pre každý web, napríklad z integrácie Remote Calendar. Len sa čítajú.",
+            "code_script": "Len pre zámok, ktorého integrácia nevie zapisovať kódy."
+          }
+        }
+      },
+      "abort": {
+        "reconfigure_successful": "Ubytovanie bolo zmenené."
+      }
+    }
+  },
+  "entity": {
+    "button": {
+      "cleaned": {
+        "name": "Upratovanie hotové"
+      }
+    },
+    "sensor": {
+      "attention": {
+        "name": "Na vybavenie"
+      },
+      "status": {
+        "name": "Stav",
+        "state": {
+          "occupied": "Obsadené",
+          "cleaning": "Na upratanie",
+          "blocked": "Blokované",
+          "ready": "Pripravené"
+        }
+      },
+      "next_arrival": {
+        "name": "Ďalší príchod"
+      },
+      "next_departure": {
+        "name": "Ďalší odchod"
+      }
+    }
+  }
+}

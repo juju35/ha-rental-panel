@@ -1,0 +1,110 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Je eerste woning",
+        "description": "Geef de ruimtes: het slot, de thermostaten, de deuren, de ramen, de leksensoren, de lichten en de waterklep worden daarin gevonden. Kies hieronder alleen wat anders moet zijn. De tijden, de codes, de schoonmaak en de verwarming stel je in het paneel in.",
+        "data": {
+          "name": "Naam",
+          "areas": "Ruimtes",
+          "calendars": "Boekingsagenda’s",
+          "lock": "Slot",
+          "code_script": "Script dat de codes schrijft",
+          "climates": "Thermostaten",
+          "openings": "Deuren en ramen",
+          "leaks": "Leksensoren",
+          "lights": "Lichten om uit te doen",
+          "water": "Waterklep"
+        },
+        "data_description": {
+          "calendars": "Eén per site, zoals die van de integratie Remote Calendar. Ze worden alleen gelezen.",
+          "code_script": "Alleen voor een slot waarvan de integratie geen codes kan schrijven."
+        }
+      }
+    },
+    "abort": {
+      "single_instance_allowed": "Het paneel is al ingesteld. Voeg er liever een woning aan toe."
+    }
+  },
+  "config_subentries": {
+    "property": {
+      "entry_type": "Woning",
+      "initiate_flow": {
+        "user": "Woning toevoegen",
+        "reconfigure": "Entiteiten wijzigen"
+      },
+      "step": {
+        "user": {
+          "title": "Een woning",
+          "description": "Geef de ruimtes: waaruit de woning bestaat wordt daarin gevonden. Kies hieronder alleen wat anders moet zijn.",
+          "data": {
+            "name": "Naam",
+            "areas": "Ruimtes",
+            "calendars": "Boekingsagenda’s",
+            "lock": "Slot",
+            "code_script": "Script dat de codes schrijft",
+            "climates": "Thermostaten",
+            "openings": "Deuren en ramen",
+            "leaks": "Leksensoren",
+            "lights": "Lichten om uit te doen",
+            "water": "Waterklep"
+          },
+          "data_description": {
+            "calendars": "Eén per site, zoals die van de integratie Remote Calendar. Ze worden alleen gelezen.",
+            "code_script": "Alleen voor een slot waarvan de integratie geen codes kan schrijven."
+          }
+        },
+        "reconfigure": {
+          "title": "Een woning",
+          "description": "Geef de ruimtes: waaruit de woning bestaat wordt daarin gevonden. Kies hieronder alleen wat anders moet zijn.",
+          "data": {
+            "name": "Naam",
+            "areas": "Ruimtes",
+            "calendars": "Boekingsagenda’s",
+            "lock": "Slot",
+            "code_script": "Script dat de codes schrijft",
+            "climates": "Thermostaten",
+            "openings": "Deuren en ramen",
+            "leaks": "Leksensoren",
+            "lights": "Lichten om uit te doen",
+            "water": "Waterklep"
+          },
+          "data_description": {
+            "calendars": "Eén per site, zoals die van de integratie Remote Calendar. Ze worden alleen gelezen.",
+            "code_script": "Alleen voor een slot waarvan de integratie geen codes kan schrijven."
+          }
+        }
+      },
+      "abort": {
+        "reconfigure_successful": "De woning is gewijzigd."
+      }
+    }
+  },
+  "entity": {
+    "button": {
+      "cleaned": {
+        "name": "Schoonmaak klaar"
+      }
+    },
+    "sensor": {
+      "attention": {
+        "name": "Te doen"
+      },
+      "status": {
+        "name": "Status",
+        "state": {
+          "occupied": "Bezet",
+          "cleaning": "Schoon te maken",
+          "blocked": "Geblokkeerd",
+          "ready": "Klaar"
+        }
+      },
+      "next_arrival": {
+        "name": "Volgende aankomst"
+      },
+      "next_departure": {
+        "name": "Volgend vertrek"
+      }
+    }
+  }
+}

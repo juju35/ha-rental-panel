@@ -1,0 +1,7 @@
+{
+  "name": "Rental",
+  "render_readme": true,
+  "zip_release": true,
+  "filename": "rental_panel.zip",
+  "homeassistant": "2025.8.0"
+}

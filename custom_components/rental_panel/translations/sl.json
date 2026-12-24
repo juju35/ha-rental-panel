@@ -1,0 +1,110 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Vaša prva nastanitev",
+        "description": "Navedite njena območja: ključavnica, termostati, vrata, okna, senzorji puščanja, luči in vodni ventil se najdejo v njih. Spodaj izberite samo to, kar mora biti drugače. Ure, kode, čiščenje in ogrevanje nastavite na plošči.",
+        "data": {
+          "name": "Ime",
+          "areas": "Območja",
+          "calendars": "Koledarji rezervacij",
+          "lock": "Ključavnica",
+          "code_script": "Skript, ki zapisuje kode",
+          "climates": "Termostati",
+          "openings": "Vrata in okna",
+          "leaks": "Senzorji puščanja",
+          "lights": "Luči za ugašanje",
+          "water": "Vodni ventil"
+        },
+        "data_description": {
+          "calendars": "Eden za vsako stran, na primer iz integracije Remote Calendar. Samo berejo se.",
+          "code_script": "Samo za ključavnico, katere integracija ne more zapisati kod."
+        }
+      }
+    },
+    "abort": {
+      "single_instance_allowed": "Plošča je že nastavljena. Raje ji dodajte nastanitev."
+    }
+  },
+  "config_subentries": {
+    "property": {
+      "entry_type": "Nastanitev",
+      "initiate_flow": {
+        "user": "Dodaj nastanitev",
+        "reconfigure": "Spremeni entitete"
+      },
+      "step": {
+        "user": {
+          "title": "Ena nastanitev",
+          "description": "Navedite njena območja: iz česa je sestavljena, se najde v njih. Spodaj izberite samo to, kar mora biti drugače.",
+          "data": {
+            "name": "Ime",
+            "areas": "Območja",
+            "calendars": "Koledarji rezervacij",
+            "lock": "Ključavnica",
+            "code_script": "Skript, ki zapisuje kode",
+            "climates": "Termostati",
+            "openings": "Vrata in okna",
+            "leaks": "Senzorji puščanja",
+            "lights": "Luči za ugašanje",
+            "water": "Vodni ventil"
+          },
+          "data_description": {
+            "calendars": "Eden za vsako stran, na primer iz integracije Remote Calendar. Samo berejo se.",
+            "code_script": "Samo za ključavnico, katere integracija ne more zapisati kod."
+          }
+        },
+        "reconfigure": {
+          "title": "Ena nastanitev",
+          "description": "Navedite njena območja: iz česa je sestavljena, se najde v njih. Spodaj izberite samo to, kar mora biti drugače.",
+          "data": {
+            "name": "Ime",
+            "areas": "Območja",
+            "calendars": "Koledarji rezervacij",
+            "lock": "Ključavnica",
+            "code_script": "Skript, ki zapisuje kode",
+            "climates": "Termostati",
+            "openings": "Vrata in okna",
+            "leaks": "Senzorji puščanja",
+            "lights": "Luči za ugašanje",
+            "water": "Vodni ventil"
+          },
+          "data_description": {
+            "calendars": "Eden za vsako stran, na primer iz integracije Remote Calendar. Samo berejo se.",
+            "code_script": "Samo za ključavnico, katere integracija ne more zapisati kod."
+          }
+        }
+      },
+      "abort": {
+        "reconfigure_successful": "Nastanitev je bila spremenjena."
+      }
+    }
+  },
+  "entity": {
+    "button": {
+      "cleaned": {
+        "name": "Čiščenje končano"
+      }
+    },
+    "sensor": {
+      "attention": {
+        "name": "Za urediti"
+      },
+      "status": {
+        "name": "Stanje",
+        "state": {
+          "occupied": "Zasedeno",
+          "cleaning": "Za čiščenje",
+          "blocked": "Blokirano",
+          "ready": "Pripravljeno"
+        }
+      },
+      "next_arrival": {
+        "name": "Naslednji prihod"
+      },
+      "next_departure": {
+        "name": "Naslednji odhod"
+      }
+    }
+  }
+}

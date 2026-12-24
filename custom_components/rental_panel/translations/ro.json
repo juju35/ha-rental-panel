@@ -1,0 +1,110 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Prima ta locuință",
+        "description": "Indică zonele ei: încuietoarea, termostatele, ușile, ferestrele, senzorii de scurgere, luminile și robinetul de apă sunt găsite în ele. Alege mai jos doar ce trebuie să fie diferit. Orele, codurile, curățenia și încălzirea se setează în panou.",
+        "data": {
+          "name": "Nume",
+          "areas": "Zone",
+          "calendars": "Calendare de rezervări",
+          "lock": "Încuietoare",
+          "code_script": "Script care scrie codurile",
+          "climates": "Termostate",
+          "openings": "Uși și ferestre",
+          "leaks": "Senzori de scurgere",
+          "lights": "Lumini de stins",
+          "water": "Robinet de apă"
+        },
+        "data_description": {
+          "calendars": "Unul pentru fiecare site, ca cele ale integrării Remote Calendar. Sunt doar citite.",
+          "code_script": "Doar pentru o încuietoare a cărei integrare nu poate scrie coduri."
+        }
+      }
+    },
+    "abort": {
+      "single_instance_allowed": "Panoul este deja configurat. Adaugă-i mai bine o locuință."
+    }
+  },
+  "config_subentries": {
+    "property": {
+      "entry_type": "Locuință",
+      "initiate_flow": {
+        "user": "Adaugă o locuință",
+        "reconfigure": "Schimbă entitățile"
+      },
+      "step": {
+        "user": {
+          "title": "O locuință",
+          "description": "Indică zonele ei: ce o compune este găsit în ele. Alege mai jos doar ce trebuie să fie diferit.",
+          "data": {
+            "name": "Nume",
+            "areas": "Zone",
+            "calendars": "Calendare de rezervări",
+            "lock": "Încuietoare",
+            "code_script": "Script care scrie codurile",
+            "climates": "Termostate",
+            "openings": "Uși și ferestre",
+            "leaks": "Senzori de scurgere",
+            "lights": "Lumini de stins",
+            "water": "Robinet de apă"
+          },
+          "data_description": {
+            "calendars": "Unul pentru fiecare site, ca cele ale integrării Remote Calendar. Sunt doar citite.",
+            "code_script": "Doar pentru o încuietoare a cărei integrare nu poate scrie coduri."
+          }
+        },
+        "reconfigure": {
+          "title": "O locuință",
+          "description": "Indică zonele ei: ce o compune este găsit în ele. Alege mai jos doar ce trebuie să fie diferit.",
+          "data": {
+            "name": "Nume",
+            "areas": "Zone",
+            "calendars": "Calendare de rezervări",
+            "lock": "Încuietoare",
+            "code_script": "Script care scrie codurile",
+            "climates": "Termostate",
+            "openings": "Uși și ferestre",
+            "leaks": "Senzori de scurgere",
+            "lights": "Lumini de stins",
+            "water": "Robinet de apă"
+          },
+          "data_description": {
+            "calendars": "Unul pentru fiecare site, ca cele ale integrării Remote Calendar. Sunt doar citite.",
+            "code_script": "Doar pentru o încuietoare a cărei integrare nu poate scrie coduri."
+          }
+        }
+      },
+      "abort": {
+        "reconfigure_successful": "Locuința a fost modificată."
+      }
+    }
+  },
+  "entity": {
+    "button": {
+      "cleaned": {
+        "name": "Curățenie terminată"
+      }
+    },
+    "sensor": {
+      "attention": {
+        "name": "De făcut"
+      },
+      "status": {
+        "name": "Stare",
+        "state": {
+          "occupied": "Ocupat",
+          "cleaning": "De curățat",
+          "blocked": "Blocat",
+          "ready": "Gata"
+        }
+      },
+      "next_arrival": {
+        "name": "Următoarea sosire"
+      },
+      "next_departure": {
+        "name": "Următoarea plecare"
+      }
+    }
+  }
+}
