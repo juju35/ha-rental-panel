@@ -1,6 +1,6 @@
 {
   "name": "ha-rental-panel",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Home Assistant integration and panel for holiday lets: bookings, codes of the lock, cleaning and heating between two stays.",
   "private": true,
   "type": "module",
