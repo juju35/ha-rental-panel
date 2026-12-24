@@ -186,7 +186,7 @@ automation:
 
 ### Privacy
 
-The names and the codes are in Home Assistant's own storage, in a file its owner alone can read, and in the panel. They are never in a sensor, the log or the diagnostics. A code is forgotten when it is taken back, the name and the entries of a guest a week after the departure. Removing a property or the integration first takes its codes back from the lock.
+The names and the codes are in Home Assistant's own storage, in a file its owner alone can read, and in the panel. They are never in a sensor, the log or the diagnostics. A code is forgotten when it is taken back, the name and the entries of a guest a week after the departure. Removing a property or the integration first takes its codes back from the lock; if the lock does not answer, a repair names the lock and the slots to empty by hand.
 
 ### Diagnostics
 

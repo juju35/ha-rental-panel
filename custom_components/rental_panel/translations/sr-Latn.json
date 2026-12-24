@@ -106,5 +106,11 @@
         "name": "Sledeći odlazak"
       }
     }
+  },
+  "issues": {
+    "code_left": {
+      "title": "Kod je možda još u bravi",
+      "description": "{property} je uklonjeno, ali brava nije odgovorila: {lock} možda još čuva kodove sa ovih mesta: {slots}. Uklonite ih ručno, pa zanemarite ovu poruku."
+    }
   }
 }

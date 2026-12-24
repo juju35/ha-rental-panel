@@ -19,10 +19,11 @@ from homeassistant.const import STATE_ON, STATE_UNAVAILABLE, STATE_UNKNOWN
 from homeassistant.core import Event, HomeAssistant, State, callback
 from homeassistant.exceptions import HomeAssistantError
 from homeassistant.helpers import entity_registry as er
+from homeassistant.helpers import issue_registry as ir
 from homeassistant.helpers.event import async_track_state_change_event
 from homeassistant.util import dt as dt_util
 
-from .codes import async_put, async_take_back, driver_of, free_slot, new_code
+from .codes import async_put, async_take_back, driver_of, free_slot, new_code, places_of
 from .const import (
     BLOCKED,
     CLEANING,
@@ -34,6 +35,7 @@ from .const import (
     CONF_LOCK,
     CONF_OPENINGS,
     CONF_WATER,
+    DOMAIN,
     OCCUPIED,
     READY,
     SETTINGS,
@@ -57,7 +59,7 @@ LATE = timedelta(hours=12)
 LOW_BATTERY = 20
 FREEZING = 5.0
 NO_STATE = (None, STATE_UNAVAILABLE, STATE_UNKNOWN)
-ERRORS = (HomeAssistantError, ValueError, TypeError, vol.Invalid)
+ERRORS = (HomeAssistantError, KeyError, ValueError, TypeError, vol.Invalid)
 
 EMPTY: dict[str, Any] = {
     "calendar": [],
@@ -376,10 +378,22 @@ class Property:
             code["state"] = "stuck"
 
     async def async_take_all_back(self) -> None:
-        """The property goes: no code stays behind it."""
+        """The property goes: no code stays behind it, and one that its lock keeps is told in the repairs."""
         for key, code in self.data["codes"].items():
             if code["where"]:
                 await self._async_take_back(key, dt_util.utcnow())
+        if left := [code["where"] for code in self.data["codes"].values() if code["where"]]:
+            ir.async_create_issue(
+                self.hass,
+                DOMAIN,
+                f"code_left_{self.id}",
+                is_fixable=False,
+                # Nothing else remembers it: it has to outlive a restart
+                is_persistent=True,
+                severity=ir.IssueSeverity.WARNING,
+                translation_key="code_left",
+                translation_placeholders={"property": self.name, **places_of(self.hass, left)},
+            )
 
     # ── What is done to the house ──
     def _waits(self, what: str, now: datetime) -> bool:

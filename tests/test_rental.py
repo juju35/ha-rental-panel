@@ -1,6 +1,7 @@
 """The stays, the codes, the cleaning, the heating, the panel's commands and the flows."""
 
 import json
+from unittest.mock import patch
 
 import pytest
 from homeassistant.components import frontend
@@ -9,6 +10,7 @@ from homeassistant.exceptions import HomeAssistantError
 from homeassistant.helpers import area_registry as ar
 from homeassistant.helpers import device_registry as dr
 from homeassistant.helpers import entity_registry as er
+from homeassistant.helpers import issue_registry as ir
 from homeassistant.setup import async_setup_component
 from homeassistant.util import dt as dt_util
 from pytest_homeassistant_custom_component.common import (
@@ -19,7 +21,7 @@ from pytest_homeassistant_custom_component.common import (
 from custom_components.rental_panel.codes import driver_of, easy, new_code
 from custom_components.rental_panel.const import DOMAIN, PANEL_PATH
 from custom_components.rental_panel.diagnostics import async_get_config_entry_diagnostics
-from custom_components.rental_panel.stays import from_event, merge
+from custom_components.rental_panel.stays import from_event, merge, overlaps
 
 # A Thursday, 09:00 in Paris
 NOW = "2026-12-24T08:00:00+00:00"
@@ -245,6 +247,62 @@ async def test_nothing_is_done_until_it_is_switched_on(hass: HomeAssistant, hous
     await house.at("2026-12-29T12:00")
     assert house.calls == []
     assert house.home.data["cleaning"]["done"] is None
+
+
+@pytest.mark.parametrize("whole", [True, False])
+async def test_a_code_its_lock_keeps_is_told_in_the_repairs(hass: HomeAssistant, house: House, whole):
+    house.book("2026-12-23", "2026-12-27", "Alex")
+    await house.setup(auto_codes=True)
+    code = next(iter(house.home.data["codes"].values()))["code"]
+    house.broken = {"zwave_js.clear_lock_usercode"}
+    home = house.home.id
+    if whole:
+        await hass.config_entries.async_remove(house.entry.entry_id)
+    else:
+        hass.config_entries.async_remove_subentry(house.entry, home)
+    await hass.async_block_till_done()
+    issue = ir.async_get(hass).async_get_issue(DOMAIN, f"code_left_{home}")
+    assert issue.is_persistent
+    assert issue.translation_placeholders == {"property": "Cottage", "lock": "Front door", "slots": "11"}
+    assert code not in str(issue)
+
+
+async def test_a_matter_lock_that_did_not_take_the_code(hass: HomeAssistant, house: House):
+    """Where the code is stays unknown: it is told as stuck, and the rest goes on."""
+    house.lock_platform("matter", "x")
+    house.book("2026-12-24", "2026-12-25")
+    await house.setup(auto_codes=True)
+    house.broken = {"matter.set_lock_credential"}
+    await house.at("2026-12-24T16:00")
+    assert house.tasks()["code_failed"]
+    await house.at("2026-12-25T11:00")
+    assert house.tasks()["code_stuck"]
+    assert house.home.data["cleaning"]
+    [key] = house.home.data["codes"]
+    house.home.async_forget_code(key)
+    await house.manager.async_evaluate()
+    assert "code_stuck" not in house.tasks()
+
+
+async def test_nothing_is_written_while_nothing_changes(house: House):
+    house.book("2026-12-28", "2026-12-30", "Alex")
+    await house.setup()
+    await house.at("2026-12-24T09:01")
+    with patch.object(house.manager._store, "async_delay_save") as save:
+        for minute in range(2, 12):
+            await house.at(f"2026-12-24T09:{minute:02d}")
+        assert not save.called
+        house.home.async_sent(house.home.stays[0]["id"], True)
+        await house.manager.async_evaluate()
+        assert save.call_count == 1
+
+
+async def test_each_stay_booked_over_a_longer_one(hass: HomeAssistant):
+    long, second, third, after = (
+        _event(name, start=f"2026-12-{first}", end=f"2026-12-{last}")
+        for name, first, last in (("Alex", 24, 31), ("Sam", 25, 26), ("Kim", 27, 28), ("Lou", 31, 32 - 1))
+    )
+    assert overlaps([after, third, long, second]) == [(long, second), (long, third)]
 
 
 @pytest.mark.parametrize(

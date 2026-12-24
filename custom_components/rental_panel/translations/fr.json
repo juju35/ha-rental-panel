@@ -106,5 +106,11 @@
         "name": "Prochain départ"
       }
     }
+  },
+  "issues": {
+    "code_left": {
+      "title": "Un code est peut-être encore dans une serrure",
+      "description": "{property} a été supprimé, mais sa serrure n'a pas répondu : {lock} contient peut-être encore les codes de ces emplacements : {slots}. Supprimez-les à la main, puis ignorez ce message."
+    }
   }
 }

@@ -106,5 +106,11 @@
         "name": "Következő távozás"
       }
     }
+  },
+  "issues": {
+    "code_left": {
+      "title": "Lehet, hogy egy kód még a zárban van",
+      "description": "{property} el lett távolítva, de a zár nem válaszolt: {lock} még tárolhatja az ezeken a helyeken lévő kódokat: {slots}. Törölje őket kézzel, majd hagyja figyelmen kívül ezt az üzenetet."
+    }
   }
 }

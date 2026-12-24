@@ -106,5 +106,11 @@
         "name": "Próxima salida"
       }
     }
+  },
+  "issues": {
+    "code_left": {
+      "title": "Puede que quede un código en una cerradura",
+      "description": "{property} se ha eliminado, pero su cerradura no ha respondido: {lock} puede conservar los códigos de estas posiciones: {slots}. Elimínelos a mano y luego ignore este mensaje."
+    }
   }
 }

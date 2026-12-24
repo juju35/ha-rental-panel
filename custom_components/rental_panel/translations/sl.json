@@ -106,5 +106,11 @@
         "name": "Naslednji odhod"
       }
     }
+  },
+  "issues": {
+    "code_left": {
+      "title": "Koda je morda še v ključavnici",
+      "description": "{property}: objekt je bil odstranjen, vendar se ključavnica ni odzvala. V {lock} so morda še kode na teh mestih: {slots}. Odstranite jih ročno, nato prezrite to sporočilo."
+    }
   }
 }
