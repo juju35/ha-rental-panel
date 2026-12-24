@@ -3,7 +3,7 @@
 from typing import Any, Final
 
 DOMAIN: Final = "rental_panel"
-VERSION: Final = "1.0.0"
+VERSION = "1.0.0"
 
 # Files served by the integration, and the sidebar panel (its own path, not /rental_panel, so the frontend's panel
 # route never shadows the files)

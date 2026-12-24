@@ -82,7 +82,14 @@ class House:
         self.device = dr.async_get(self.hass).async_get_or_create(
             config_entry_id=entry.entry_id, identifiers={(platform, identifier)}
         )
-        registry.async_get_or_create("lock", platform, "1", suggested_object_id="front_door", device_id=self.device.id)
+        registry.async_get_or_create(
+            "lock",
+            platform,
+            "1",
+            suggested_object_id="front_door",
+            device_id=self.device.id,
+            original_name="Front door",
+        )
         registry.async_update_entity(LOCK, area_id=self.area)
         battery = registry.async_get_or_create(
             "sensor", platform, "b", suggested_object_id=f"battery_{platform}", device_id=self.device.id
@@ -94,7 +101,7 @@ class House:
     def add(self, entity: str, state: str, **attributes) -> None:
         domain, name = entity.split(".")
         registry = er.async_get(self.hass)
-        registry.async_get_or_create(domain, "test", name, suggested_object_id=name)
+        registry.async_get_or_create(domain, "test", name, suggested_object_id=name, original_name=name)
         registry.async_update_entity(entity, area_id=self.area)
         self.hass.states.async_set(entity, state, {"friendly_name": name.capitalize(), **attributes})
 
