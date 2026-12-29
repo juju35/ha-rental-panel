@@ -83,6 +83,8 @@ This builds on other Home Assistant integrations, so keep the `## Supported inte
 - A tab returns its blocks through `b(id, html)`: only the blocks that changed are drawn again; a form being filled never is.
 - Tests evaluate the bundle (`test/load.mjs`); the mock data is in `scripts/mock-states.mjs` (neutral names only).
 - The architecture of the integration is in `custom_components/rental_panel/AGENT.md`.
+- The release adds a `.gz` next to each JavaScript file: Home Assistant serves it in the file's place. Replacing a file of an
+  installed release by hand means removing its `.gz` too.
 
 ## Translations
 - English is the source. Keep every language in sync when a user-facing string changes.
