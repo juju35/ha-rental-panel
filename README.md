@@ -12,6 +12,9 @@
 
 <p align="center"><img src="https://raw.githubusercontent.com/juju35/ha-rental-panel/main/custom_components/rental_panel/brand/icon.png" alt="Rental" width="120"></p>
 
+<p align="center">💛 <b>Free and open source.</b> Support my work with a coffee or a <a href="https://github.com/juju35/ha-rental-panel">star on GitHub ⭐</a><br>
+<a href="https://buymeacoffee.com/julienstep9"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me a Coffee" height="36"></a></p>
+
 Home Assistant integration that adds a panel for your **holiday lets** to the sidebar: who arrives and who leaves, read from the calendars of the booking sites, a **code of the lock for each stay**, the **cleaning** and the **heating** between two guests. Everything stays at home: no account, no service of its own.
 
 [![Open your Home Assistant instance and open a repository inside the Marketplace.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/marketplace_repository/?owner=juju35&repository=ha-rental-panel&category=integration)
