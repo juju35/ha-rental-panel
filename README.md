@@ -90,6 +90,7 @@ The heating works with any `climate` entity, the lights with `light`, the water 
 - A calendar of your bookings
 - A lock with a keypad, for the codes
 
+<!-- ha-marketplace:exclude-start -->
 ## Installation
 
 ### Via the Marketplace (recommended)
@@ -296,6 +297,22 @@ Settings:
 | Light | Dark |
 |---|---|
 | <img src="https://raw.githubusercontent.com/juju35/ha-rental-panel/main/screenshots/header-settings.gif" alt="header of Settings" width="420"> | <img src="https://raw.githubusercontent.com/juju35/ha-rental-panel/main/screenshots/header-settings-dark.gif" alt="header of Settings, dark theme" width="420"> |
+
+## How it works
+
+- **The stays** come from the calendars, which give no identifier: a stay is known by its days. The same booking in two calendars is merged into one.
+- **Each property is looked at every minute** and at each change, in this order: the departure, the codes (taken back first, then written), the heating, the water, the tasks. What failed is tried again after 5 minutes.
+- **A stay that has begun is never removed by a calendar**, nor are those of a calendar that does not answer.
+- **During a stay**, the heating is never set again: the guests choose.
+
+To debug:
+
+```yaml
+logger:
+  default: warning
+  logs:
+    custom_components.rental_panel: debug
+```
 
 ## Development
 
