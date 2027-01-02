@@ -8,7 +8,7 @@
  * English is built in; the other languages are loaded on demand from /rental_panel/i18n/<lang>.json.
  */
 
-export const RENTAL_VERSION = "1.0.2";
+export const RENTAL_VERSION = "1.0.3";
 export const RN_TABS = ["today", "bookings", "codes", "cleaning", "heating", "settings"];
 export const RN_ACCENT = "#1e88e5";
 
